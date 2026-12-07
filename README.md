@@ -19,7 +19,6 @@ where I simulate attacks, write custom detection rules and document everything f
 ![CyberChef](https://img.shields.io/badge/CyberChef-6CA6CD?style=for-the-badge)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-C41E3A?style=for-the-badge)
 ![Sysmon](https://img.shields.io/badge/Sysmon-0078D6?style=for-the-badge)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 
 
 ## 🛠️ Languages & Systems
