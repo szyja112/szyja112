@@ -44,6 +44,7 @@ where I simulate attacks, write custom detection rules and document everything f
 | Project | Description | Status |
 |---|---|---|
 | 🎣 Phishing Analyzer | Python CLI analyzing .eml files (headers, SPF/DKIM/DMARC, URLs, attachments), risk scoring, JSONL output for SIEM | ✅ Completed · tested in a home lab with Wazuh |
+| 🛡️ OPNsense + Suricata Lab | Segmented homelab network: OPNsense firewall with default deny, Suricata IDS → IPS tested with real attacks, firewall and IDS logs in Wazuh with a MITRE-mapped rule | ✅ Completed · tested in a home lab with Wazuh |
 
 ---
 
